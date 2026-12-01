@@ -70,7 +70,9 @@
     "pageFirstLaunchDisabledLatched": false,
     "dnsRetrySoonerLatched": true,
     "pageCodeCacheOffLatched": true,
+    "customShortcutsLatched": true,
     "errorReportsToIntakeLatched": true,
+    "runRecordsToIntakeLatched": true,
     "sidebarMode": "chat",
     "bypassPermissionsModeEnabled": true,
     "bypassPermissionsOptInByAccount": {
@@ -119,7 +121,10 @@
           "colWeightsByMode": {},
           "rowSplit": 0.5,
           "draftNonce": 0,
-          "lastPrimaryCodeSession": null
+          "lastPrimaryCodeSession": {
+            "id": "session_01FHkGVhr8qZFft1oJASms7M",
+            "type": "bridge"
+          }
         },
         "version": 4
       },
@@ -281,9 +286,14 @@
       },
       "fastMode": false,
       "fastModeStateMigrated.<uuid-5>.<uuid-6>": true,
-      "ultrathinkAvailable.claude-fable-5-2.<uuid-6>": true
+      "ultrathinkAvailable.claude-fable-5-2.<uuid-6>": true,
+      "epitaxy.lateViewDefault": false
     },
-    "customShortcutsLatched": true,
-    "runRecordsToIntakeLatched": true
+    "releaseChannel": "latest",
+    "mainBundleAfterReadyLatched": true,
+    "keptLaunchDiskLatched": "offline",
+    "httpCacheTestSide": "simple",
+    "launchWorkHoldDisabledLatched": true,
+    "keptLaunchLatchedOrganization": "<uuid-5>"
   }
 }
