@@ -67,8 +67,11 @@
     "orgWorkAcrossAppsDisabled": false,
     "ccdScheduledTasksEnabled": true,
     "httpCacheZstdLatched": true,
+    "httpCacheTestSide": "simple",
     "pageFirstLaunchDisabledLatched": false,
-    "dnsRetrySoonerLatched": true,
+    "keptLaunchDiskLatched": "offline",
+    "keptLaunchLatchedOrganization": "<uuid-5>",
+    "launchWorkHoldDisabledLatched": false,
     "pageCodeCacheOffLatched": true,
     "customShortcutsLatched": true,
     "errorReportsToIntakeLatched": true,
@@ -290,10 +293,28 @@
       "epitaxy.lateViewDefault": false
     },
     "releaseChannel": "latest",
-    "mainBundleAfterReadyLatched": true,
-    "keptLaunchDiskLatched": "offline",
-    "httpCacheTestSide": "simple",
-    "launchWorkHoldDisabledLatched": true,
-    "keptLaunchLatchedOrganization": "<uuid-5>"
+    "keptLaunchEdgeAnsweredAt": 1796154357000,
+    "launchChunkCacheLatched": true,
+    "keptLaunchStoredCopyTag": "W/\"kept.a3f121cead.1796218262.1796230427.feb32dfe6266f1db.ab3e3495c905.2712ddf47eba3995\"",
+    "keptLaunchStoredCopyColor": "dark",
+    "keptLaunchStoredCopyUrl": "https://claude.ai/",
+    "keptLaunchStoredCopyNotes": [
+      {
+        "tag": "W/\"kept.a3f121cead.1796218262.1796230427.feb32dfe6266f1db.ab3e3495c905.2712ddf47eba3995\"",
+        "url": "https://claude.ai/",
+        "appVersion": "18.21953.0"
+      },
+      {
+        "tag": "W/\"kept.a3f121cead.1796218262.1796230426.feb32dfe6266f1db.ab3e3495c905.2712ddf47eba3995\"",
+        "url": "https://claude.ai/?keptCheck=1",
+        "appVersion": "18.21953.0"
+      },
+      {
+        "tag": "W/\"kept.5d3c078eb9.1796146848.1796154364.6081227f28b48677.413e3495c905.4ca531867b6a181c\"",
+        "url": "https://claude.ai/",
+        "appVersion": "18.21953.0"
+      }
+    ],
+    "crashpadUploadLatched": true
   }
 }
