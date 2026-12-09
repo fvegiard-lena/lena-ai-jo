@@ -72,7 +72,7 @@
     "httpCacheSizeSide": "large",
     "keptLaunchDiskLatched": "offline",
     "keptLaunchLatchedOrganization": "<uuid-5>",
-    "keptLaunchEdgeAnsweredAt": 1796726465000,
+    "keptLaunchEdgeAnsweredAt": 1796760479000,
     "keptLaunchCopyAnswers": {
       "https://claude.ai/": {
         "tag": "W/\"kept.aa905e3a54.1796621437.1796648504.86da63e42e5ae5a8.a93ece95c980.615452dc2fbce00e.Lb23e6b7a67cb80f4.cb2ccb7afc797000.Oj63da5m8xfDxMJMhQFy/TAaulm3U8F8YxTyvI75Tbc=~dNIe4O5txFR8YP1afNLJRPID+ao8lb5SA+TxAH5GPfQ=~OK4ja5wtW/Cp/8jEDP6tij3pd1y3U6j+2vuHfx+3MJo=~hdQYoBzuU/36KSn0kI2VLw5UYvbENjvfqhNgGtbxWrk=~vIWMX4QwvzogWQT9N0XPs9NiJvMUVWQE/5boftoP2BE=~hfNaBInfN4GIGCCpn3a10B/QcnO6wWbwBzRIOirPoZM=~R1LJU+9XAMsAhE6IhM1JuDGwsqYXF+0GkiOCe/VoOy4=~MFFRl98QROWcpEsKD/4SpEUeb7xoJZSJJPXBRLcbgFI=~JUm6ZerxejBWs9GZeSdbEkrgpjUF6CybPfwwxd8uleM=~Mbv0UDQsW2tAHyKEEziM6H82MtqPtP4Q9tpggLKN1NI=~dNHgqZvoHAQ+au1393Y4wY3lr/QhQm3wXCz6UDh3hY8=~8i9zssw3g5XLX96V3oPbNtNyWpCEWhNqA6w2xak5dXc=~yXQ2a9869vpQaAK1PlszIN14bX0XX6v0s7aha2/6Oww=~7Zceyi9C3NbKrpg+vJpiZvCe87VCQmydlnHFHWnLjpw=~kzpx07jCoMNSlZ7bePpgYmxGbVHxMAk1q3TBO8xW5/4=~rbX5+JAEEwKOzfpbMzdkXSvML0bwlkBCM6sNmc/Aik0=~TzJKHfs/HK2thsN8FdMLo1l05nV/Ra24iorei2zurrQ=~PLaaRcJAd88s15NXyaoaMU27dAe0I8qjAXa/b3+Xt6g=~TwQutQiC6DRYqhh2Jf091icSjKVl2K5+1dDugyVS7fw=~ZyolX61VemKPSSqPCmhl6viUnH00pRV7O5OJ6v/+Clo=~7l2ieumfNTf+SA1ndnHPocXuVBWo7i4eNdctyH2CUV0=~M3CaoVUjNnHtcY7qamP8zmPM82NofJCCOZU96VTYRk8=~Zj8qfKk3RHpRzIAH+CfyaTR2AOETNr1tiUUVkUCBRlI=~LPIJakY0dFy6SjVJluCWFofop/nTjCgwGLmVvnkKFSM=~xRVA8gSOvdlEzsiT5cjjFcWBbMgKAsdSS4i8LV5VXWc=~B4/SwSG+hQVHF7zmie7Cgi30s7wxYv2RcCscNNF4aoo=~vOuP7A0QJwuntFFsdmxPJiprI3kulAJoS6JfHgTJRw8=~slL0ViK/6J3WZYTjxKREWbuYyZZDVDPsoRvInCwTelU=~OswxX+JoSmAiuJQUrglVuUHUjRrA619v1uMTvCNak6I=~sJCkwfJ84aLE83Gpt/PSji7qswCZ25rIDvLis/XOhHQ=~FxXuDAI2H/GSi37tvPn03kiM6qI6kkSZcybUeztmvJ8=~k4L4FPKywI/DiDPVqKu7HiPsazz7CB0KYxWtKy3X3vY=~wG4YDjRlIvnkksrHCoIbDM4h1I8InAuYsU3B1Tq+HAI=~5IdjSNKLfLyZ44LOngXuZuXixtapOSwum29VfE98J8I=~67AZW5Tsflm4R2u9RULQJ3RK12pU7BW4zvVtr3kiTyA=~oVppmhBmE3wNWXrDYy6ATTupd8NT+MBlN1h6dx8wvJ4=~~~~PJyo+WgG+Axe~VnrVhneS3ttl7VQP4Vx9Tx7w3TUpaFkfGbuXWqadAyyovFCYYQyHjNsSPTq/4iIXxFvTZ9BU8NnJy7NxSC1g~rcdpF1OIX7dLSnFpmHTj~+4rOip/9HKSWMiftae+UzCMpgqRwQuVb~Rz5ztQLdVwv4WwwBuba/XhLFNCJa~1snoV9i+Vxgs~7e9UHkeoMXyE+JgOf7Dz6rc5oE4PkWHU1UsaZEvrHUE=\"",
@@ -110,6 +110,7 @@
     "launchImageReadLatched": true,
     "customShortcutsLatched": true,
     "sandboxStatusOffMainLatched": true,
+    "directSaveLatched": true,
     "launchImportsAfterRequestLatched": true,
     "crashpadUploadLatched": true,
     "errorReportsToIntakeLatched": true,
